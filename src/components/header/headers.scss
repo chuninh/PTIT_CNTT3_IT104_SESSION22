@@ -1,0 +1,109 @@
+.todo-container {
+    width: 350px;
+    margin: 30px auto;
+    padding: 20px;
+    background: #f44c61;
+    border-radius: 10px;
+    color: #fff;
+    font-family: Arial, sans-serif;
+  
+    .title {
+      font-size: 28px;
+      margin-bottom: 5px;
+    }
+  
+    .subtitle {
+      font-size: 14px;
+      
+      margin-bottom: 20px;
+    }
+  
+    .todo-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 20px;
+  
+      .todo-item {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background: rgba(255, 255, 255, 0.1);
+        margin-bottom: 10px;
+        padding: 10px;
+        border-radius: 6px;
+  
+        span {
+          font-size: 16px;
+        }
+  
+        &.done span {
+          text-decoration: line-through;
+          opacity: 0.7;
+        }
+  
+        .actions {
+          display: flex;
+          align-items: center;
+          gap: 8px;
+  
+          input[type="checkbox"] {
+            transform: scale(1.2);
+          }
+  
+          button {
+            background: transparent;
+            border: none;
+            color: #fff;
+            font-size: 16px;
+            cursor: pointer;
+          }
+        }
+      }
+    }
+  
+    .toggle-move {
+      margin-bottom: 15px;
+  
+      label {
+        font-size: 14px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+  
+      input[type="checkbox"] {
+        transform: scale(1.2);
+        margin-left: 10px;
+      }
+    }
+  
+    .add-todo {
+      display: flex;
+      gap: 10px;
+  
+      input {
+        flex: 1;
+        padding: 8px;
+        border-radius: 5px;
+        border: none;
+        outline: none;
+        font-size: 14px;
+      }
+  
+      button {
+        padding: 8px 12px;
+        background: #fff;
+        color: #f44c61;
+        font-weight: bold;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: 0.2s;
+  
+        &:hover {
+          background: #ffe1e5;
+        }
+      }
+    }
+  }
+  
